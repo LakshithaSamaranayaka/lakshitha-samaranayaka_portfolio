@@ -287,7 +287,7 @@ export default function HeroAnimation() {
           width: 700px;
           height: 620px;
           bottom: -60px;
-          left: 50%;
+          left: 45%;
           transform: translateX(-50%) translateZ(0);
           display: flex;
           align-items: flex-end;
