@@ -867,14 +867,7 @@ export default function Portfolio() {
             </div>
           </MotionBlock>
 
-          <TechnologySection
-            categories={categories}
-            skillCategory={skillCategory}
-            setSkillCategory={setSkillCategory}
-            filteredSkills={filteredSkills}
-            selectedSkill={selectedSkill}
-            setActiveSkill={setActiveSkill}
-          />
+          <TechnologySection />
         </div>
       </section>
 
