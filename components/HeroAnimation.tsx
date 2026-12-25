@@ -101,11 +101,12 @@ export default function HeroAnimation() {
         .ha-container {
           position: relative;
           width: 100%;
+          max-width: 100%;
           height: 610px;
           display: flex;
           align-items: center;
           justify-content: center;
-          overflow: visible;
+          overflow: hidden;
           isolation: isolate;
           perspective: 1800px;
         }
@@ -285,6 +286,7 @@ export default function HeroAnimation() {
         .ha-profile {
           position: absolute;
           width: 700px;
+          max-width: 100%
           height: 620px;
           bottom: -60px;
           left: 50%;
@@ -292,7 +294,7 @@ export default function HeroAnimation() {
           display: flex;
           align-items: flex-end;
           justify-content: center;
-          z-index: 2;
+          z-index: 4;
           pointer-events: none;
         }
 
@@ -462,23 +464,35 @@ export default function HeroAnimation() {
 
         @media (max-width: 760px) {
           .ha-container {
-            height: 490px;
+            height: 430px;
           }
 
           .ha-scene {
-            transform: scale(0.85);
+            transform: scale(0.66);
+            transform-origin: center center:
           }
+
+          .ha-orbit{
+            z-index: 2;
         }
+         
+          .ha-gold-orbit{
+            z-index 1;
+          }
+
+          .ha-profile{
+            z-index: 4;
+          }
 
         @media (max-width: 420px) {
           .ha-container {
-            height: 420px;
+            height: 390px;
             max-width: 100%;
             overflow: hidden;
           }
 
           .ha-scene {
-            transform: scale(0.85);
+            transform: scale(0.56);
             transform-origin: center center;
           }
         }
@@ -488,7 +502,7 @@ export default function HeroAnimation() {
           .ha-orbit,
           .ha-icon-join,
           .ha-icon-card {
-            animation: none;
+          animation: none;
           }
         }
       `}</style>
