@@ -139,7 +139,7 @@ export default function HeroAnimation() {
         /* Shared 3D orbit centre */
         .ha-gold-orbit {
           position: absolute;
-          left: 400%;
+          left: 40%;
           top: 30%;
           width: 1px;
           height: 1px;
