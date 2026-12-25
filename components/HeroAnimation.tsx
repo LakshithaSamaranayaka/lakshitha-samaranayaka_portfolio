@@ -286,7 +286,7 @@ export default function HeroAnimation() {
         .ha-profile {
           position: absolute;
           width: 700px;
-          max-width: 100%
+          max-width: 100%;
           height: 620px;
           bottom: -60px;
           left: 50%;
@@ -469,20 +469,21 @@ export default function HeroAnimation() {
 
           .ha-scene {
             transform: scale(0.66);
-            transform-origin: center center:
+            transform-origin: center center;
           }
 
-          .ha-orbit{
+          .ha-orbit {
             z-index: 2;
-        }
-         
-          .ha-gold-orbit{
-            z-index 1;
           }
 
-          .ha-profile{
+          .ha-gold-orbit {
+            z-index: 1;
+          }
+
+          .ha-profile {
             z-index: 4;
           }
+        }
 
         @media (max-width: 420px) {
           .ha-container {
@@ -497,6 +498,15 @@ export default function HeroAnimation() {
           }
         }
 
+        @media (prefers-reduced-motion: reduce) {
+          .ha-gold-ring-wrap,
+          .ha-orbit,
+          .ha-icon-join,
+          .ha-icon-card {
+            animation: none;
+          }
+        }
+        
         @media (prefers-reduced-motion: reduce) {
           .ha-gold-ring-wrap,
           .ha-orbit,
