@@ -106,7 +106,7 @@ export default function HeroAnimation() {
           display: flex;
           align-items: center;
           justify-content: center;
-          overflow: hidden;
+          overflow: visible;
           isolation: isolate;
           perspective: 1800px;
         }
@@ -138,14 +138,7 @@ export default function HeroAnimation() {
 
         /* Shared 3D orbit centre */
         .ha-gold-orbit {
-          position: absolute;
-          left: 40%;
-          top: 30%;
-          width: 1px;
-          height: 1px;
-          transform-style: preserve-3d;
-          pointer-events: none;
-          z-index: 3;
+          
         }
 
         .ha-gold-ring-wrap {
@@ -286,7 +279,6 @@ export default function HeroAnimation() {
         .ha-profile {
           position: absolute;
           width: 700px;
-          max-width: 100%;
           height: 620px;
           bottom: -60px;
           left: 50%;
@@ -294,7 +286,7 @@ export default function HeroAnimation() {
           display: flex;
           align-items: flex-end;
           justify-content: center;
-          z-index: 4;
+          z-index: 2;
           pointer-events: none;
         }
 
@@ -464,36 +456,23 @@ export default function HeroAnimation() {
 
         @media (max-width: 760px) {
           .ha-container {
-            height: 430px;
+            height: 490px;
           }
 
           .ha-scene {
-            transform: translateX(-14px) scale(0.68);
-            transform-origin: center center;
-          }
-
-          .ha-orbit {
-            left: 44%;
-            top: 42%;
-            z-index: 2;
-          }
-
-          .ha-gold-orbit {
-            z-index: 1;
-          }
-
-          .ha-profile {
-            z-index: 4;
+            transform: scale(0.85);
           }
         }
 
         @media (max-width: 420px) {
           .ha-container {
-            height: 390px;
+            height: 420px;
+            max-width: 100%;
+            overflow: hidden;
           }
 
           .ha-scene {
-            transform: translateX(-18px) scale(0.56);
+            transform: scale(0.85);
             transform-origin: center center;
           }
         }
@@ -504,14 +483,6 @@ export default function HeroAnimation() {
           .ha-icon-join,
           .ha-icon-card {
             animation: none;
-          }
-        }
-        @media (prefers-reduced-motion: reduce) {
-          .ha-gold-ring-wrap,
-          .ha-orbit,
-          .ha-icon-join,
-          .ha-icon-card {
-          animation: none;
           }
         }
       `}</style>
