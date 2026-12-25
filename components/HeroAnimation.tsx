@@ -468,11 +468,13 @@ export default function HeroAnimation() {
           }
 
           .ha-scene {
-            transform: scale(0.66);
+            transform: translateX(-14px) scale(0.68);
             transform-origin: center center;
           }
 
           .ha-orbit {
+            left: 44%;
+            top: 42%;
             z-index: 2;
           }
 
@@ -488,12 +490,10 @@ export default function HeroAnimation() {
         @media (max-width: 420px) {
           .ha-container {
             height: 390px;
-            max-width: 100%;
-            overflow: hidden;
           }
 
           .ha-scene {
-            transform: scale(0.56);
+            transform: translateX(-18px) scale(0.56);
             transform-origin: center center;
           }
         }
@@ -506,7 +506,6 @@ export default function HeroAnimation() {
             animation: none;
           }
         }
-        
         @media (prefers-reduced-motion: reduce) {
           .ha-gold-ring-wrap,
           .ha-orbit,
