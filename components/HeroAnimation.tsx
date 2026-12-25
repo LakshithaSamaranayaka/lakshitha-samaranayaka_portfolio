@@ -287,7 +287,7 @@ export default function HeroAnimation() {
           width: 700px;
           height: 620px;
           bottom: -60px;
-          left: 45%;
+          left: 50%;
           transform: translateX(-50%) translateZ(0);
           display: flex;
           align-items: flex-end;
@@ -473,10 +473,13 @@ export default function HeroAnimation() {
         @media (max-width: 420px) {
           .ha-container {
             height: 420px;
+            max-width: 100%;
+            overflow: hidden;
           }
 
           .ha-scene {
-            transform: scale(0.72);
+            transform: scale(0.85);
+            transform-origin: center center;
           }
         }
 
